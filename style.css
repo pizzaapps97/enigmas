@@ -1,0 +1,16 @@
+@font-face{font-family:Caprasimo;src:url(Caprasimo-Regular.ttf);font-display:swap}
+@font-face{font-family:Figtree;font-weight:300 900;src:url(Figtree.ttf);font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;background:#3a2342;color:#35203f;font:400 18px/1.6 Figtree,system-ui,sans-serif}
+header{max-width:720px;margin:0 auto;padding:44px 24px 34px;display:flex;gap:20px;align-items:center;color:#fbeadb}
+header img{width:88px;height:88px;border-radius:21px;flex:none}
+header h1{margin:0;font:400 clamp(28px,7vw,40px)/1.1 Caprasimo,serif}
+header p{margin:6px 0 0;font-size:16px}
+main{max-width:720px;margin:0 auto;background:#fff6e6;border-radius:28px;padding:32px clamp(22px,6vw,48px) 40px}
+h2{font:400 24px/1.2 Caprasimo,serif;margin:34px 0 8px;color:#7a2f6d}
+main>:first-child{margin-top:0}
+p,ul{margin:0 0 14px}ul{padding-left:22px}li{margin-bottom:6px}
+a{color:#a83a28;font-weight:600;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #7a2f6d;outline-offset:3px;border-radius:4px}
+.mail{display:inline-block;background:#c8402f;color:#fff;text-decoration:none;padding:13px 22px;border-radius:16px;overflow-wrap:anywhere}
+footer{max-width:720px;margin:0 auto;padding:26px 24px 48px;font-size:16px;color:#e9dcf2}footer a{color:#ffcf6b}
